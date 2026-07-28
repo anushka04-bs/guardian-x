@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Node / React
+node_modules/
+dist/
+
+# Machine Learning Models
+*.pth
+*.pt
+
+# IDE settings
+.vscode/
+
+# Operating System files
+.DS_Store
+Thumbs.db
