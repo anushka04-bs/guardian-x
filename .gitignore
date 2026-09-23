@@ -17,3 +17,14 @@ dist/
 # Operating System files
 .DS_Store
 Thumbs.db
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+.venv/
+
+# InfluxDB runtime data
+deployment/influxdb/data/
+
+!backend/app/ml/guardian_model.pt
